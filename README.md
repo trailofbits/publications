@@ -564,6 +564,7 @@ The following clients have engaged Trail of Bits for 5 or more security reviews:
 
 | Product | Date | Level of <br />Effort | Announcement | Report |
 | ---| --: | :-: | --- | :-: |
+| [Google Private Compute Transparency Infrastructure](https://developers.google.com/private-compute-infra-toolkit/transparency-services/security-assessment) | Nov 2026 | 11 | | [📄✅](reviews/2026-11-google-transparency-infrastructure-and-avs-securityreview.pdf) |
 | [Google Private AI Compute, Secure Server-Side Memory](https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/) | Sep 2026 | 5 | | [📄✅](reviews/2026-09-google-secure-memory-securityreview.pdf) |
 | [OpenAI OpenClaw](https://openclaw.ai) | Sep 2026 | 3 | | [📄](reviews/2026-09-openai-openclaw-securityreview.pdf) |
 | [YOLOv7](https://github.com/WongKinYiu/yolov7/) | Oct 2023 | 4 | | [📄](reviews/2023-10-yolov7-securityreview.pdf) |
