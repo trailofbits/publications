@@ -574,6 +574,7 @@ The following clients have engaged Trail of Bits for 5 or more security reviews:
 
 | Product | Date | Level of <br />Effort | Announcement | Report |
 | ---| --: | :-: | --- | :-: |
+| [DV Labs Charon Pedersen DKG](https://github.com/ObolNetwork/charon) | Dec 2026 | 2.6 | | [📄✅](reviews/2026-12-dvlabs-charonpedersendkg-securityreview.pdf) |
 | [SimpleX Chat](https://simplex.chat/) | Nov 2026 | 2 |[SimpleX Chat](https://simplex.chat/blog/20261121-simplex-chat-security-audit-trail-of-bits-security-process.html)| [📄✅](reviews/2026-11-simpleXchat-securityreview.pdf) |
 | [Bron CGGMP21](https://bron.org/) | Oct 2026 | 3 | | [📄✅](reviews/2026-10-bron-cggmp21-securityreview.pdf) |
 | [MAGIC Grants Monero FCMP ++ Crypto](https://magicgrants.org/) | Jul 2026 | 2 | | [📄✅](reviews/2026-07-magicgrants-monerofcmp++crypto-securityreview.pdf) |
@@ -586,7 +587,6 @@ The following clients have engaged Trail of Bits for 5 or more security reviews:
 | [NEAR One MPC Chain Signatures](https://docs.near.org/chain-abstraction/chain-signatures) | Mar 2025 | 6 | | [📄](reviews/2025-03-near-one-mpc-chain-signatures-securityreview.pdf) |
 | [NEAR One Robust ECDSA](https://docs.near.org/chain-abstraction/chain-signatures) | Feb 2026 | 6.4 | | [📄✅](reviews/2026-02-near-one-robust-ecdsa-securityreview.pdf) |
 | [Anza BLS Signatures](https://anza.xyz) | Mar 2026 | 1 | | [📄](reviews/2026-03-anza-blssignatures-securityreview.pdf) |
-| [DV Labs Charon Pedersen DKG](https://github.com/ObolNetwork/charon) | Feb 2026 | 2 | | [📄✅](reviews/2026-02-dv-labs-charon-pedersen-dkg-securityreview.pdf) |
 | [Anza Token-2022 Confidential Transfer, Cryptography](https://www.anza.xyz/) | Jan 2026 | 7 | | [📄](reviews/2026-01-anza-token-2022-confidential-transfer-cryptography-securityreview.pdf) |
 | [Calyx Institute HSM Provisioning Ceremony Scripts](https://calyxos.org/) | Jan 2026 | 1 | | [📄✅](reviews/2026-01-calyx-hsm-provisioning-ceremony-scripts-securityreview.pdf) |
 | [BSV Blockchain TS-SDK](https://bsvassociation.org/) | Jan 2026 | 6 | | [📄✅](reviews/2026-01-bsv-association-ts-sdk-securityreview.pdf) |
